@@ -1,21 +1,9 @@
-# LumenCompute
+# Lumen Compute
 
-Which jobs actually reached the model? Lumen tracks work from assignment to a saved training checkpoint. Each verified contribution can count once.
+[Website](https://lumencompute.ai/) · [Whitepaper 1.0](Lumen-EN.pdf) · [Korean translation](Lumen-KO.pdf)
 
-[Website](https://lumencompute.ai/) · [Whitepaper](https://lumencompute.ai/Lumen-EN.pdf) · [Translations](https://lumencompute.ai/ko.html)
+Lumen tests how ordinary computers can contribute to selected updates of a 35B AI model. [Review the 24-hour experiment](lumen-35b-01.md) or [inspect the CSV](lumen-01-work.csv).
 
-## Inspect a day of Lumen 35B training
+The proposed supply starts at zero. Only a verified mining claim would mint production LUM. The [earlier RC2 demo](https://lumencompute.ai/demo.html) illustrates historical arithmetic under a different test contract. No token sale. No conversion from test assets.
 
-Over 24 hours, 375 checkpoints recorded 175,457 training tokens. A test client running alongside an existing worker contributed 7,187 tiles. The data cannot establish the speedup from an additional machine.
-
-[Read field notes 01](lumen-35b-01.md) · [Checkpoint data](lumen-01-work.csv) · [Six scaling observations](lumen-01-width.csv)
-
-## Check a testnet reward
-
-Open the [interactive demo](https://lumencompute.ai/demo.html?en). Select the duplicate and compare the raw sum with the credited amount. Remove an eligible task and check which totals change.
-
-This is a Base Sepolia research preview. No token sale. Test balances do not convert to production LUM.
-
-## Contact
-
-[General](mailto:hello@lumencompute.ai) · [Partnerships](mailto:partners@lumencompute.ai) · [Support](mailto:support@lumencompute.ai)
+Compute and AI pilots: partners@lumencompute.ai
